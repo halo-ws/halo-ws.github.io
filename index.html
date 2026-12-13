@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HALO is a proposed EuroSys 2027 workshop on heterogeneous accelerator orchestration and the operation of large-model systems.">
+  <meta name="description" content="HALO (Heterogeneous Accelerators and Low-precision Optimization) is a EuroSys 2027 workshop.">
   <title>HALO Workshop | EuroSys 2027</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;700&amp;family=Noto+Sans:wght@400..700&amp;family=Roboto+Condensed:wght@500..700&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
@@ -69,7 +69,8 @@
       object-fit: cover;
     }
     #program table { font-family: var(--mono); }
-    #program thead th { background: var(--halo-ink); color: #fff; }
+    #program thead th, .apc-rates thead th { background: var(--halo-ink); color: #fff; }
+    .apc-rates tbody th { background: var(--halo-lavender); }
 
     #dates {
       --dates-mono: "JetBrains Mono", var(--mono);
@@ -124,7 +125,7 @@
           <img src="./img/HALO_Logo.png" alt="HALO" width="416" height="159"
             style="display: block; max-width: 100%; height: auto; margin-inline: auto;">
         </h1>
-        <p class="subtitle">Heterogeneous Accelerator Lifecycle and<br class="wide-break"> Orchestration for Large-Model Systems</p>
+        <p class="subtitle">Heterogeneous Accelerators and<br class="wide-break"> Low-precision Optimization</p>
         <div class="event-meta">
           <span>
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -164,13 +165,48 @@
 
         <section id="submissions">
           <h2>Call for Papers</h2>
-          <p>HALO welcomes original systems research, industrial experience, early-stage ideas, position papers, negative results, and demonstrations. Contributions focused on models, kernels, or compilers should include a clear systems contribution.</p>
+          <p>HALO 2027 invites short research papers presenting original contributions, preliminary results, novel concepts, and emerging research directions in heterogeneous accelerators, low-precision optimization, and efficient computing systems. Contributions focused on models, kernels, or compilers should include a clear systems contribution.</p>
           <div class="paper-types">
-            <div><h3>Systems and experience papers</h3><p class="page-limit">Up to 6 pages</p><p>Original research, deployed systems, or substantial operational experience.</p></div>
-            <div><h3>Short papers</h3><p class="page-limit">Up to 2 pages</p><p>Early-stage ideas, positions, negative results, industrial challenges, or demonstrations.</p></div>
+            <div><h3>Short research papers</h3><p class="page-limit">4–6 pages</p><p>Papers should present self-contained original research, including when reporting preliminary findings.</p></div>
           </div>
-          <p>The proposed submission format is ACM two-column, with references excluded from the page limit. The workshop plans to use HotCRP for double-blind review. The submission link is pending.</p>
-          <p>ACM Digital Library proceedings are planned, subject to confirmation. The proposed format requires at least one author of each accepted contribution to register and present in person.</p>
+
+          <h3>Submission Instructions</h3>
+          <ul>
+            <li><strong>Paper length.</strong> The page limit includes figures and tables and excludes references.</li>
+            <li><strong>Formatting.</strong> Use the <a href="https://www.acm.org/publications/proceedings-template">ACM conference proceedings template</a> in the two-column conference format.</li>
+            <li><strong>Review process.</strong> All submissions will undergo double-blind peer review. Anonymize your manuscript and remove information that could identify the authors.</li>
+            <li><strong>Originality.</strong> Submissions must present original, unpublished work and may be under consideration only at HALO while under review.</li>
+            <li><strong>Presentation.</strong> At least one author of each accepted paper must register for and present the work in person at the workshop.</li>
+          </ul>
+          <p>The workshop plans to use HotCRP. The submission link is pending.</p>
+
+          <h3>Publication and Proceedings</h3>
+          <p>HALO plans to publish accepted papers in ACM-sponsored workshop proceedings in the ACM Digital Library under ACM’s Open Access publishing model. Publication is subject to confirmation of the proceedings arrangements and completion of ACM’s publication requirements.</p>
+          <p>Authors may opt out of the planned ACM proceedings and present without archival publication, including if they plan to submit their work elsewhere or cannot cover applicable publication charges. With the authors’ consent, accepted papers that opt out may be made available on the workshop website.</p>
+          <p>To opt out, <a href="mailto:demo.masouros@microlab.ntua.gr">email the workshop organizers</a> immediately after submitting your manuscript.</p>
+
+          <h3 id="acm-open">ACM Open Access and Publication Charges</h3>
+          <p>ACM transitioned to fully Open Access publishing on January 1, 2026. Short research papers published in ACM proceedings are subject to ACM’s Article Processing Charge (APC) policy. No APC is required if the corresponding author’s institution participates in ACM Open or the corresponding author qualifies for a full waiver.</p>
+          <p>The following rates reflect ACM’s 2027 subsidy for ACM-sponsored proceedings. The member and non-member rates apply when the corresponding author has neither ACM Open coverage nor a full waiver.</p>
+          <table class="apc-rates" aria-labelledby="acm-open">
+            <thead>
+              <tr><th scope="col">Author category</th><th scope="col">APC per paper (USD)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Corresponding author covered by ACM Open</th><td>$0</td></tr>
+              <tr><th scope="row">Corresponding author eligible for a full waiver</th><td>$0</td></tr>
+              <tr><th scope="row">ACM/SIG member</th><td>$500</td></tr>
+              <tr><th scope="row">Non-member</th><td>$750</td></tr>
+            </tbody>
+          </table>
+          <p>Additional discounts may apply under ACM’s waiver and discount policies. Submission is free. Any applicable APC is payable only upon acceptance for publication and is handled directly through ACM’s publication process.</p>
+          <p>Check your eligibility before submitting using these official ACM resources.</p>
+          <ul>
+            <li><a href="https://libraries.acm.org/acmopen/open-participants">ACM Open – Participating Institutions</a></li>
+            <li><a href="https://libraries.acm.org/acmopen/article-types">ACM Open – Eligible Article Types</a></li>
+            <li><a href="https://www.acm.org/publications/policies/policy-on-open-access-apc-waivers-and-discounts">ACM APC Waivers and Discounts Policy</a></li>
+            <li><a href="https://www.acm.org/publications/open-access-model-for-acm-and-sig-sponsored-conferences-frequently-asked-questions">ACM Open Access Publishing FAQ</a></li>
+          </ul>
         </section>
 
         <section id="program">
