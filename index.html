@@ -58,7 +58,7 @@
     .paper-types > div, #contact { background: var(--halo-lavender); border-color: var(--halo-lavender-border); }
     #contact a { color: var(--halo-purple); }
     .paper-types .page-limit { color: var(--halo-purple); }
-    .people li { display: flex; align-items: center; gap: .75rem; }
+    .people li { display: flex; align-items: flex-start; gap: .75rem; }
     .organizer-photo {
       flex: none;
       width: 4rem;
@@ -68,6 +68,31 @@
       background: var(--halo-lavender);
       object-fit: cover;
     }
+    .organizer-bio summary {
+      display: block;
+      width: fit-content;
+      color: var(--halo-ink);
+      cursor: pointer;
+    }
+    .organizer-bio summary::-webkit-details-marker { display: none; }
+    .organizer-bio summary:hover strong {
+      text-decoration: underline;
+      text-underline-offset: .15em;
+    }
+    .organizer-bio summary:focus-visible { outline: 2px solid var(--halo-purple); outline-offset: 3px; }
+    .organizer-bio summary strong::after {
+      content: "";
+      display: inline-block;
+      width: .45rem;
+      height: .45rem;
+      margin-inline-start: .45rem;
+      border: solid var(--halo-purple);
+      border-width: 0 2px 2px 0;
+      vertical-align: .2em;
+      transform: rotate(45deg);
+    }
+    .organizer-bio[open] summary strong::after { transform: rotate(-135deg); }
+    .organizer-bio p { margin-top: .45rem; font-size: .95rem; }
     #program table { font-family: var(--mono); }
     #program thead th { background: var(--halo-ink); color: #fff; }
 
@@ -195,35 +220,83 @@
           <ul class="people">
             <li>
               <img class="organizer-photo" src="./img/henk_corporaal.png" alt="" width="64" height="64">
-              <div><strong>Henk Corporaal</strong><span>Eindhoven University of Technology</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Henk Corporaal</strong>
+                  <span>Eindhoven University of Technology</span>
+                </summary>
+                <p>Henk Corporaal is a professor emeritus in the Electronic Systems group at Eindhoven University of Technology. His research covers heterogeneous and parallel architectures, compilers, deep-learning mapping, near-memory computing, and energy-efficient hardware and software co-design.</p>
+              </details>
             </li>
             <li>
               <img class="organizer-photo" src="./img/dimitrios_soudris.png" alt="" width="64" height="64">
-              <div><strong>Dimitrios Soudris</strong><span>National Technical University of Athens</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Dimitrios Soudris</strong>
+                  <span>National Technical University of Athens</span>
+                </summary>
+                <p>Dimitrios Soudris is a professor at the National Technical University of Athens and directs its Microprocessors and Digital Systems Laboratory. His research spans heterogeneous and reconfigurable architectures, accelerators, embedded and cloud systems, and low-power design.</p>
+              </details>
             </li>
             <li>
               <span class="organizer-photo" aria-hidden="true"></span>
-              <div><strong>Muhammad Shafique</strong><span>New York University Abu Dhabi</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Muhammad Shafique</strong>
+                  <span>New York University Abu Dhabi</span>
+                </summary>
+                <p>Muhammad Shafique is a professor of computer engineering at NYU Abu Dhabi and a Global Network Professor at NYU Tandon. He works on AI hardware, brain-inspired computing, energy-efficient and robust systems, hardware security, and memory-system optimization.</p>
+              </details>
             </li>
             <li>
               <img class="organizer-photo" src="./img/christina_giannoula.png" alt="" width="64" height="64">
-              <div><strong>Christina Giannoula</strong><span>Max Planck Institute for Software Systems</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Christina Giannoula</strong>
+                  <span>Max Planck Institute for Software Systems</span>
+                </summary>
+                <p>Christina Giannoula is a tenure-track faculty member at the Max Planck Institute for Software Systems. Her research connects computer architecture and systems with high-performance and sustainable computing, including AI runtimes, processing-in-memory, and memory disaggregation.</p>
+              </details>
             </li>
             <li>
               <span class="organizer-photo" aria-hidden="true"></span>
-              <div><strong>Yubin Xia</strong><span>Shanghai Jiao Tong University</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Yubin Xia</strong>
+                  <span>Shanghai Jiao Tong University</span>
+                </summary>
+                <p>Yubin Xia is a professor at Shanghai Jiao Tong University. His research focuses on operating systems, virtualization, computer architecture, and security, with an emphasis on efficient system software and support for emerging workloads.</p>
+              </details>
             </li>
             <li>
               <img class="organizer-photo" src="./img/zheng_li.png" alt="" width="64" height="64">
-              <div><strong>Zheng Li</strong><span>Huawei European Research Institute</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Zheng Li</strong>
+                  <span>Huawei European Research Institute</span>
+                </summary>
+                <p>Zheng Li is a senior R&amp;D and innovation leader at Huawei European Research Institute. His work spans computing architecture, artificial intelligence, and industrial software, with a focus on research strategy and academic collaboration.</p>
+              </details>
             </li>
             <li>
               <span class="organizer-photo" aria-hidden="true"></span>
-              <div><strong>Stefano Corda</strong><span>Huawei Technologies Switzerland AG</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Stefano Corda</strong>
+                  <span>Huawei Technologies Switzerland AG</span>
+                </summary>
+                <p>Stefano Corda is a researcher at Huawei Technologies Switzerland AG. He works on high-performance and energy-efficient computing, including heterogeneous AI infrastructure, accelerator integration, deployment constraints, and hardware and software co-design.</p>
+              </details>
             </li>
             <li>
               <img class="organizer-photo" src="./img/dimosthenis_masouros_stylized.png" alt="" width="64" height="64">
-              <div><strong>Dimosthenis Masouros</strong><span>National Technical University of Athens</span></div>
+              <details class="organizer-bio">
+                <summary>
+                  <strong>Dimosthenis Masouros</strong>
+                  <span>National Technical University of Athens</span>
+                </summary>
+                <p>Dimosthenis Masouros is a postdoctoral researcher at the Microprocessors and Digital Systems Laboratory of the National Technical University of Athens. His research covers cloud resource management, runtime optimization, heterogeneous accelerator scheduling, and energy-efficient large-model inference.</p>
+              </details>
             </li>
           </ul>
           <p>Program committee membership is pending.</p>
