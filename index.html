@@ -113,9 +113,10 @@
     .date-list time { display: block; color: var(--muted); font: .875rem/1.5 var(--dates-mono); }
     #dates p { font-size: .875rem; }
     .date-actions { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); }
-    .date-actions .button { display: block; background: var(--halo-blue); text-align: center; font-size: .875rem; font-weight: 700; }
-    .date-actions .button:hover { background: #2659e6; }
-    .date-actions .button:focus-visible { outline-color: #c0c8e8; }
+    .date-actions .button { display: block; }
+    .button.submit-paper { background: var(--halo-blue); text-align: center; font-size: .875rem; font-weight: 700; }
+    .button.submit-paper:hover { background: #2659e6; }
+    .button.submit-paper:focus-visible { outline-color: #c0c8e8; }
   </style>
 </head>
 <body id="top">
@@ -203,7 +204,7 @@
             <li><strong>Originality.</strong> Submissions must present original, unpublished work and may be under consideration only at HALO while under review.</li>
             <li><strong>Presentation.</strong> At least one author of each accepted paper must register for and present the work in person at the workshop.</li>
           </ul>
-          <p>The workshop plans to use HotCRP. The submission link is pending.</p>
+          <p><a class="button submit-paper" href="https://halo27.hotcrp.com/">Submit a paper</a></p>
 
           <h3>Publication and Proceedings</h3>
           <p>HALO plans to publish accepted papers in ACM-sponsored workshop proceedings in the ACM Digital Library under ACM’s Open Access publishing model. Publication is subject to confirmation of the proceedings arrangements and completion of ACM’s publication requirements.</p>
@@ -275,7 +276,7 @@
               </details>
             </li>
             <li>
-              <span class="organizer-photo" aria-hidden="true"></span>
+              <img class="organizer-photo" src="./img/muhammad_shafique.png" alt="" width="64" height="64">
               <details class="organizer-bio">
                 <summary>
                   <strong>Muhammad Shafique</strong>
@@ -315,7 +316,7 @@
               </details>
             </li>
             <li>
-              <span class="organizer-photo" aria-hidden="true"></span>
+              <img class="organizer-photo" src="./img/stefano_corda.png" alt="" width="64" height="64">
               <details class="organizer-bio">
                 <summary>
                   <strong>Stefano Corda</strong>
@@ -350,7 +351,7 @@
           </ul>
           <p>All dates are tentative. Submission-related deadlines are at 23:59 Anywhere on Earth (AoE).</p>
           <div class="date-actions">
-            <a class="button" href="#submissions">Submission details</a>
+            <a class="button submit-paper" href="https://halo27.hotcrp.com/">Submit a paper</a>
           </div>
         </section>
         <section class="side-card" id="contact">
