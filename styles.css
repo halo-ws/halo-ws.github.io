@@ -54,12 +54,21 @@ nav a:hover { text-decoration: underline; }
 .paper-types, .people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem; }
 .paper-types > div, .side-card { padding: 1.15rem; border: 1px solid var(--line); border-radius: .65rem; background: var(--surface); }
 .page-limit { color: var(--accent-dark); font: 700 .9rem/1.5 var(--mono); }
+#submissions .paper-types { grid-template-columns: 1fr; }
+#submissions > h3 { margin-top: 1.5rem; }
+#submissions > h3 + p { margin-top: .45rem; }
+#submissions > ul { padding-inline-start: 1.25rem; color: var(--muted); }
+#submissions > ul li + li { margin-top: .35rem; }
 .side-card + .side-card { margin-top: 1rem; }
 .side-card h2 { font-size: 1.45rem; margin-bottom: .65rem; }
 table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
 th, td { border-bottom: 1px solid var(--line); padding: .65rem .8rem; text-align: left; vertical-align: top; }
 th { background: var(--surface); }
 td:first-child { white-space: nowrap; font: .875rem/1.65 var(--mono); }
+.apc-rates tbody th { font-weight: 600; }
+.apc-rates thead th:last-child, .apc-rates td { text-align: right; }
+.apc-rates td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.apc-rates + p { margin-top: 1rem; }
 .people li { border-bottom: 1px solid var(--line); padding-bottom: .55rem; }
 .people span { display: block; color: var(--muted); font-size: .95rem; }
 footer { padding-block: 1.25rem; border-top: 1px solid var(--line); background: var(--surface); font-size: .9rem; }
