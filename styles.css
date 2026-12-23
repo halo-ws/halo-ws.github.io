@@ -29,7 +29,9 @@ section[id] { scroll-margin-top: 6rem; }
 .header-inner, footer .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .header-inner { min-height: 4.25rem; padding-block: .65rem; }
 .wordmark { display: inline-flex; align-items: center; gap: .55rem; color: var(--ink); font: 700 1rem var(--mono); white-space: nowrap; text-decoration: none; }
-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.2rem; }
+.linkedin { display: grid; place-items: center; flex: none; width: 2.25rem; height: 2.25rem; border-radius: .3rem; }
+.linkedin:hover, .linkedin:focus-visible { background: var(--halo-lavender); }
+nav { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.2rem; }
 nav a { color: var(--muted); font-size: .9rem; font-weight: 600; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .nav-cta { color: var(--accent-dark); }
@@ -76,7 +78,9 @@ footer { padding-block: 1.25rem; border-top: 1px solid var(--line); background: 
 
 @media (max-width: 52rem) {
   .site-header { position: static; }
-  .header-inner { align-items: flex-start; flex-direction: column; gap: .65rem; }
+  .header-inner { display: grid; grid-template-columns: 1fr auto; gap: .65rem; }
+  .linkedin { grid-column: 2; grid-row: 1; }
+  nav { grid-column: 1 / -1; margin-left: 0; }
   section[id] { scroll-margin-top: 1rem; }
   .content-layout { grid-template-columns: 1fr; padding-top: 2.5rem; }
 }
